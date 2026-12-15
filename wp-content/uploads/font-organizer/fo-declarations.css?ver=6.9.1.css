@@ -1,0 +1,10 @@
+/* This Awesome CSS file was created by Font Orgranizer from Hive :) */
+
+
+@font-face {
+    font-family: 'mouse-deco';
+    
+    src: url('Mouse_Deco.ttf') format('truetype'),
+url('Mouse_Deco-1.ttf') format('truetype');
+font-weight: normal;
+}
